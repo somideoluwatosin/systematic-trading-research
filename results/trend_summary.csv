@@ -1,0 +1,7 @@
+strategy,cagr_2020_22,cagr_2022_26,cagr_full,max_dd_full,sharpe_full,vol_full,75pm_paid,75pm_value
+T1 12-month momentum,3.2,2.5,2.7,-25.2,0.25,15.5,6225,6289
+T3 50/200 moving average,-2.7,-3.2,-3.0,-40.5,-0.12,15.2,6225,5525
+T2 Donchian 55/20,-12.7,-9.3,-10.4,-52.7,-0.98,10.3,6225,4351
+"Buy & hold, 8 markets equal weight",6.7,6.4,6.5,-13.6,0.78,8.3,6225,7747
+"Buy & hold, Nasdaq only",21.4,13.7,16.0,-35.6,0.71,24.7,6225,10318
+T1 + T3 combined (half each),0.4,-0.2,-0.0,-30.2,0.07,14.1,6225,5914
