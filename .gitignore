@@ -1,0 +1,12 @@
+# secrets - never commit
+oanda_token.txt
+.env
+*.token
+# price data (large, re-downloadable with tools/fetch_oanda.py)
+data/
+oanda_data/
+*.zip
+# python
+__pycache__/
+*.pyc
+.venv/
