@@ -1,7 +1,7 @@
 """Download OANDA's current overnight financing rates for the 8 markets (read-only).
 
 Run in the same folder as before:  python fetch_financing.py
-Paste your demo token with RIGHT-CLICK when asked. It saves oanda_financing.csv - upload that file to Claude.
+Paste your demo token with RIGHT-CLICK when asked. It saves oanda_financing.csv.
 The file contains only public rate information, no account details or token.
 """
 import csv
@@ -53,7 +53,7 @@ def main():
     print(f"{'Instrument':<12}{'Long rate':>12}{'Short rate':>12}")
     for r in rows:
         print(f"{r['instrument']:<12}{str(r['long_rate']):>12}{str(r['short_rate']):>12}")
-    print("\nSaved oanda_financing.csv - upload it to Claude.")
+    print("\nSaved oanda_financing.csv.")
 
 
 if __name__ == "__main__":
