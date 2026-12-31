@@ -2,6 +2,7 @@
 
 A Python backtesting engine and an evidence-based test of retail trading strategies, built to answer one question honestly: **do popular strategies still work on data they have never seen, after real broker costs?**
 
+> **Status:** active project, being built and extended through 2027 (see Next steps).  
 > Educational research only - not financial advice. No real money is traded by this code.
 
 ## What this project does
@@ -44,6 +45,9 @@ python run_unseen.py   # out-of-sample tests
 python trend.py        # trend-following portfolio
 ```
 
-## Next steps
+## Next steps (2027 roadmap)
 
-Paper-trade 12-month momentum on a demo account with monthly rebalancing, and compare live results with the backtest before considering real money.
+- Paper-trade 12-month momentum on an OANDA demo account with monthly rebalancing, and compare live results with the backtest.
+- Add automated tests for the engine and a GitHub Actions workflow to run them on every push.
+- Add volatility-targeting and cost-sensitivity reports to the results.
+- Only consider real money after paper trading matches the backtest.
