@@ -149,10 +149,10 @@ def main():
                 print(f"\n  {inst} {g}: skipped (HTTP {e.code}: {why})")
                 skipped.append(f"{inst} {g}: HTTP {e.code} {why}")
     if skipped:
-        print("\nSkipped (screenshot this list for Claude):")
+        print("\nSkipped:")
         for s in skipped:
             print("  " + s)
-    print(f"\nFinished. Zip the '{OUT}' folder and upload it to Claude.")
+    print(f"\nFinished. Price files saved in the '{OUT}' folder.")
 
 
 if __name__ == "__main__":
