@@ -6,7 +6,7 @@ How to run (Windows/Mac):
   3. In the same folder, create a text file called oanda_token.txt and paste ONLY your demo
      API token into it (one line). Save it. Never share or upload this file.
   4. Run:  python fetch_oanda.py
-  5. When it finishes, zip ONLY the "oanda_data" folder and upload it to Claude.
+  5. When it finishes, the price files are saved in the "oanda_data" folder (git-ignored).
 
 Uses only Python's built-in libraries. Read-only: it downloads prices and cannot place trades.
 """
